@@ -1,7 +1,7 @@
 skin-health-analyzer
 AI-powered skin lesion classifier built with TensorFlow and Streamlit (using HAM10000 dataset)
 
-An AI-powered skin lesion classification app** that analyzes uploaded skin images using a deep learning model trained on the HAM10000 dermatology dataset.  
+An AI-powered skin lesion classification app that analyzes uploaded skin images using a deep learning model trained on the HAM10000 dermatology dataset.  
 Built with TensorFlow (MobileNetV2) and Streamlit for an intuitive web interface.
 
 Features
